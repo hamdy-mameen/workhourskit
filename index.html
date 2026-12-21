@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free work hours, overtime and timesheet tools. Calculate shifts, estimate overtime pay and export your weekly timesheet to Excel.">
+  <meta name="theme-color" content="#101827">
+  <title>WorkHoursKit — Free Work Hours & Timesheet Tools</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="WorkHoursKit home"><span class="brand-mark">W</span> WorkHoursKit</a>
+    <nav><a href="#tools">Free tools</a><a href="#how-it-works">How it works</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> SIMPLE TOOLS. CLEAR WORK HOURS.</div>
+      <h1>Make every work hour <em>count.</em></h1>
+      <p class="hero-copy">Practical, free tools to calculate working time, estimate overtime pay and organize timesheets — right in your browser.</p>
+      <a class="primary-link" href="#tools">Explore free tools <span>↓</span></a>
+      <div class="trust-line"><span>✓</span> No account required <span>✓</span> Your entries stay in your browser</div>
+    </section>
+
+    <section id="tools" class="tools-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TOOLKIT</div><h2>Work smarter with your time</h2></div>
+        <p>Choose a tool to get started. Results update instantly.</p>
+      </div>
+
+      <div class="tool-grid">
+        <article class="tool-card">
+          <div class="tool-icon blue">◷</div>
+          <div class="card-kicker">TOOL 01</div>
+          <h3>Working Hours Calculator</h3>
+          <p>Calculate the duration of a shift, subtract breaks and handle overnight work.</p>
+          <form id="hours-form" class="tool-form">
+            <div class="field-row">
+              <label>Start time<input id="start-time" type="time" value="09:00" required></label>
+              <label>End time<input id="end-time" type="time" value="17:00" required></label>
+            </div>
+            <label>Unpaid break (minutes)<input id="break-minutes" type="number" min="0" max="1440" value="30"></label>
+            <button class="action-button" type="submit">Calculate hours</button>
+            <div class="result-panel" id="hours-result" aria-live="polite">Your result will appear here.</div>
+          </form>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-icon violet">＄</div>
+          <div class="card-kicker">TOOL 02</div>
+          <h3>Overtime Calculator</h3>
+          <p>Estimate overtime earnings using your hourly rate and overtime multiplier.</p>
+          <form id="overtime-form" class="tool-form">
+            <label>Regular hourly rate<input id="hourly-rate" type="number" min="0" step="0.01" value="10"></label>
+            <div class="field-row">
+              <label>Overtime hours<input id="overtime-hours" type="number" min="0" step="0.25" value="5"></label>
+              <label>Overtime multiplier<input id="overtime-multiplier" type="number" min="1" step="0.05" value="1.5"></label>
+            </div>
+            <label>Currency code<input id="currency-code" type="text" maxlength="3" value="USD" placeholder="USD"></label>
+            <button class="action-button" type="submit">Calculate overtime pay</button>
+            <div class="result-panel" id="overtime-result" aria-live="polite">Your result will appear here.</div>
+          </form>
+        </article>
+
+        <article class="tool-card timesheet-card">
+          <div class="tool-icon teal">▦</div>
+          <div class="card-kicker">TOOL 03</div>
+          <h3>Weekly Timesheet Generator</h3>
+          <p>Enter your daily hours, review the weekly total and export the sheet to Excel.</p>
+          <div class="timesheet-wrap">
+            <div class="timesheet-head"><span>Day</span><span>Hours worked</span></div>
+            <div id="timesheet-rows"></div>
+          </div>
+          <div class="timesheet-total"><span>Weekly total</span><strong id="weekly-total">0.00 hrs</strong></div>
+          <button class="action-button" id="export-timesheet" type="button">Export to Excel</button>
+          <p class="small-note" id="export-note" aria-live="polite">Your timesheet is prepared locally in your browser.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="info-section">
+      <div class="info-copy">
+        <div class="eyebrow">PRIVATE BY DESIGN</div>
+        <h2>Your work data stays yours.</h2>
+        <p>These tools calculate results on your device. You do not need to create an account or upload your timesheet to a server.</p>
+      </div>
+      <div class="info-points">
+        <div><span>01</span><p><strong>Enter your details</strong><br>Use simple fields designed for everyday work calculations.</p></div>
+        <div><span>02</span><p><strong>Review your results</strong><br>Check totals before you use or export them.</p></div>
+        <div><span>03</span><p><strong>Export when ready</strong><br>Download your weekly timesheet as an Excel workbook.</p></div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="eyebrow">QUICK ANSWERS</div>
+      <h2>Frequently asked questions</h2>
+      <details><summary>Can the working hours calculator handle overnight shifts?</summary><p>Yes. If the end time is earlier than the start time, the calculator treats the end time as the following day.</p></details>
+      <details><summary>Are these tools free to use?</summary><p>Yes. The tools on this page are free to use and do not require an account.</p></details>
+      <details><summary>Is my timesheet uploaded anywhere?</summary><p>No. Calculations happen in your browser. The Excel export is generated on your device.</p></details>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">W</span> WorkHoursKit</a><p>Simple tools for better workday planning.</p><small>© <span id="year"></span> WorkHoursKit. All rights reserved.</small></footer>
+</body>
+</html>

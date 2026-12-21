@@ -1,1 +1,26 @@
-# workhourskit
+# WorkHoursKit
+
+A free, browser-based toolkit for work time calculations.
+
+## Included in this first MVP
+- Working Hours Calculator (supports overnight shifts and unpaid breaks)
+- Overtime Calculator
+- Weekly Timesheet Generator with `.xlsx` export
+
+## Run locally
+Open `index.html` in a modern browser. Excel export uses the SheetJS browser library from jsDelivr, so an internet connection is needed for that feature.
+
+## Deploy on Cloudflare Pages
+This is a static site with no build step:
+- Connect this GitHub repository to Cloudflare Pages.
+- Production branch: `main`
+- Build command: leave blank
+- Build output directory: `/` (or `.` if the dashboard requires a value)
+
+All calculations run in the visitor's browser. No user-entered timesheet data is sent to a server.
+
+## Before public launch
+- Add a real custom domain when the project can afford one.
+- Update sitemap/canonical URLs after the final domain is chosen.
+- Add Privacy, Terms and Contact pages with accurate project details.
+- Test the calculators and Excel export on desktop and mobile.
