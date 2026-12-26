@@ -22,5 +22,5 @@ All calculations run in the visitor's browser. No user-entered timesheet data is
 ## Before public launch
 - Add a real custom domain when the project can afford one.
 - Update sitemap/canonical URLs after the final domain is chosen.
-- Add Privacy, Terms and Contact pages with accurate project details.
+- Privacy Policy, Terms of Use, and Contact pages are included. Review them whenever hosting, analytics, advertising, or data practices change.
 - Test the calculators and Excel export on desktop and mobile.
