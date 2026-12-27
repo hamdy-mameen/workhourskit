@@ -24,3 +24,9 @@ All calculations run in the visitor's browser. No user-entered timesheet data is
 - Update sitemap/canonical URLs after the final domain is chosen.
 - Privacy Policy, Terms of Use, and Contact pages are included. Review them whenever hosting, analytics, advertising, or data practices change.
 - Test the calculators and Excel export on desktop and mobile.
+
+## SEO files
+- `robots.txt` allows public crawling and points crawlers to the sitemap.
+- `sitemap.xml` lists the homepage and the three public information pages.
+- Canonical and Open Graph metadata are included in all four HTML pages.
+- After deployment, submit `sitemap.xml` in Google Search Console.
