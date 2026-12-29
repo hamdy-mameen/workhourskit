@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://b3ffcf8c-workhourskit.hamdymamin.workers.dev/</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://b3ffcf8c-workhourskit.hamdymamin.workers.dev/privacy.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://b3ffcf8c-workhourskit.hamdymamin.workers.dev/terms.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://b3ffcf8c-workhourskit.hamdymamin.workers.dev/contact.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
+  <url><loc>https://workhourskit.hamdymamin.workers.dev/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://workhourskit.hamdymamin.workers.dev/privacy.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://workhourskit.hamdymamin.workers.dev/terms.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://workhourskit.hamdymamin.workers.dev/contact.html</loc><changefreq>monthly</changefreq></url>
 </urlset>

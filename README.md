@@ -10,9 +10,9 @@ A free, browser-based toolkit for work time calculations.
 ## Run locally
 Open `index.html` in a modern browser. Excel export uses the SheetJS browser library from jsDelivr, so an internet connection is needed for that feature.
 
-## Deploy on Cloudflare Pages
+## Deploy on Cloudflare Workers
 This is a static site with no build step:
-- Connect this GitHub repository to Cloudflare Pages.
+- Connect this GitHub repository to Cloudflare Workers.
 - Production branch: `main`
 - Build command: leave blank
 - Build output directory: `/` (or `.` if the dashboard requires a value)
@@ -30,3 +30,7 @@ All calculations run in the visitor's browser. No user-entered timesheet data is
 - `sitemap.xml` lists the homepage and the three public information pages.
 - Canonical and Open Graph metadata are included in all four HTML pages.
 - After deployment, submit `sitemap.xml` in Google Search Console.
+
+## Monthly Employee Attendance Sheet
+
+Daily status, clock-in/out, breaks, worked hours and overtime, with Attendance and Summary Excel worksheets. Calculations run locally in the browser.

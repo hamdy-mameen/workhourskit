@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://b3ffcf8c-workhourskit.hamdymamin.workers.dev/sitemap.xml
+Sitemap: https://workhourskit.hamdymamin.workers.dev/sitemap.xml
